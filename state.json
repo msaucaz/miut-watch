@@ -16,7 +16,9 @@
     "76872979127a14d1",
     "8c12151f35109573",
     "8f969ebf7a5a1e0f",
+    "901d9cb1069dd80c",
     "9160ef8a368da821",
+    "976ca2561574a26c",
     "a3fba061c1848256",
     "bbb646ffa07c8f31",
     "bcf38d0aae5092f2",
@@ -28,33 +30,33 @@
   "heartbeat": "2026-11-09T15:20:27.045154+00:00",
   "pages": {
     "https://miutmadeira.com/fr/inscriptions/": {
-      "hash": "3933db82de122329d327e33c565242a4930df69b2aecc40a0a5d7a805865f685",
-      "len": 2088,
+      "hash": "e63b7ecf00441a380d7554fa6bea14dadfeb3add8649aca42e26218b2e94621a",
+      "len": 2090,
       "opening": false
     },
     "https://miutmadeira.com/fr/reglement/": {
-      "hash": "ca5bf67ea040008980516e9783e1beb6039bcee08d88bc1412fc83740ee4fb0d",
-      "len": 40378,
+      "hash": "51f972bf0b502c86635a197266a5fb56abd96ccafef5ec226ee3abd90b8f1da3",
+      "len": 40379,
       "opening": false
     },
     "https://miutmadeira.com/inscricoes/": {
-      "hash": "f4d566b9d63eaed890e59cc265549a65d9e55135fbb84b201d565210dc98b5b4",
-      "len": 2138,
+      "hash": "b1372f8d17ba4d511a2ecff920b295ca55c1165b259facd788deffbf98974623",
+      "len": 2133,
       "opening": false
     },
     "https://miutmadeira.com/pt/inscricoes/": {
-      "hash": "14c15a43f2c5f1f1804fddb2025af1da265d90001b313e16d2d9cffc20462403",
-      "len": 2140,
+      "hash": "d9cae3e5beaee68f7614bbe3708b34c356ff4ec080cc42320188c3d615135d3d",
+      "len": 2139,
       "opening": false
     },
     "https://miutmadeira.com/registrations/": {
-      "hash": "b004edf4d50c2de25387b54ff8dbe642016bf565e18447bb1bb67027e812fff8",
-      "len": 2074,
+      "hash": "87b4495d533a5b58fc2cfe1d05c64d609852aa9f542964df3616c747b22e39eb",
+      "len": 2077,
       "opening": false
     },
     "https://miutmadeira.com/regulations/": {
-      "hash": "368a0e3f09f72665dd04c364ed72372cba8cfa3b3686efb97bb3492312e4a4fa",
-      "len": 65367,
+      "hash": "28a41f90f56bfcae2e43a1ffc45218e07a402efca4befef6082cd09157672891",
+      "len": 65360,
       "opening": false
     }
   }
