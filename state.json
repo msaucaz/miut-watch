@@ -30,33 +30,33 @@
   "heartbeat": "2026-11-09T15:20:27.045154+00:00",
   "pages": {
     "https://miutmadeira.com/fr/inscriptions/": {
-      "hash": "f2b52776415456740fcd9484babb0b5ae2a9377a703dac2dfedb66f84c89fb71",
-      "len": 2092,
+      "hash": "e3820193f9229be2b06affaeb93db13706fd870300b6b6e60f3e529bf1b89b85",
+      "len": 2088,
       "opening": false
     },
     "https://miutmadeira.com/fr/reglement/": {
-      "hash": "73790ba7310365b878c4d35148798539848c0d7f56faf04dca13cd7ca6979141",
+      "hash": "26ac1ff9cdb55bf8c3dc3bf46a87b81b4d6b6a0856a165f89f151ed8baaf1eef",
       "len": 40378,
       "opening": false
     },
     "https://miutmadeira.com/inscricoes/": {
-      "hash": "db3499abfa54f7c305563c0951f9ddc4cd15466ab820f5213b515d5aed95ba7c",
-      "len": 2139,
+      "hash": "358af9c73b6ed90f119ec48284fcacb681e67cf726a00596f2dce504e5ab38fa",
+      "len": 2141,
       "opening": false
     },
     "https://miutmadeira.com/pt/inscricoes/": {
-      "hash": "023a1471c2511ef9a9e3b3e8fcc64f0fadc966458a58dc7ec7aea991f96cd119",
-      "len": 2139,
+      "hash": "d361bd9d28f62f680b50e98daa7a4c9a87b0aee9f748f25f9ee9474ec4db2ca9",
+      "len": 2142,
       "opening": false
     },
     "https://miutmadeira.com/registrations/": {
-      "hash": "d461a5118680db5fe748774e69389fb5075058a4a7b89e77fed3d7353eac8ba2",
-      "len": 2073,
+      "hash": "b0190cc1cea6e21eb51cfe64efa0a28b9098be981245b1d91116628838463f97",
+      "len": 2076,
       "opening": false
     },
     "https://miutmadeira.com/regulations/": {
-      "hash": "5cf35ffc6bda1173a2b7269a776b3701a089483d62258be22fba5e03148142a6",
-      "len": 65362,
+      "hash": "347a67e8cb6977e2a964c60fabcf64b478c5b3a81ea0c63c30d10d0292fb663b",
+      "len": 65367,
       "opening": false
     }
   }
