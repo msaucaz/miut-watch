@@ -11,6 +11,7 @@
     "4066a61640242178",
     "4c5c6d2b5855641b",
     "4d0e04338efcdf72",
+    "5fc75e0530e67d42",
     "6821b3d9eca1b724",
     "727c3ffc362ba16e",
     "76872979127a14d1",
@@ -18,6 +19,7 @@
     "8f969ebf7a5a1e0f",
     "901d9cb1069dd80c",
     "9160ef8a368da821",
+    "956cc1e1d4d1adb8",
     "976ca2561574a26c",
     "a3fba061c1848256",
     "bbb646ffa07c8f31",
@@ -30,33 +32,33 @@
   "heartbeat": "2026-12-28T15:41:19.590095+00:00",
   "pages": {
     "https://miutmadeira.com/fr/inscriptions/": {
-      "hash": "9bf765e77851f247af398bcda2433ba9bf61447a49d0cba57447acdc29e89f47",
-      "len": 2088,
+      "hash": "f4caa5adb3af2b9c48c7d33211f1314232561640763a7efa63d3ff28982de196",
+      "len": 2093,
       "opening": false
     },
     "https://miutmadeira.com/fr/reglement/": {
-      "hash": "24c47fbc9c3fbf12c31c294724692aca53b26f17c983abd9bdcbe69e8c1b82ef",
-      "len": 40382,
+      "hash": "3d31e7be881c44709e2762f6da1d28256642dcc545973081538b891e7b8beefe",
+      "len": 40379,
       "opening": false
     },
     "https://miutmadeira.com/inscricoes/": {
-      "hash": "e735f4d438687a98f122726abb9ce52265e20cc6a8edd25d2321432556d9400f",
-      "len": 2137,
+      "hash": "06e9e6a7a521b39ed7f5fcb60f77b457a8907e58f662aeda4d13c64279fe90ed",
+      "len": 2140,
       "opening": false
     },
     "https://miutmadeira.com/pt/inscricoes/": {
-      "hash": "650507727b504b3104457cc81522f29be818fc53e42aee6a9bef90bb7bc90eff",
-      "len": 2136,
+      "hash": "2a493d484208394fbc5c4dd83555dfd848ed74dea1cd75cc9bb28ff329507787",
+      "len": 2138,
       "opening": false
     },
     "https://miutmadeira.com/registrations/": {
-      "hash": "bfd986b1136d40c9082567e85956cc75eeea4ce38b83dd4e6b7ceeea30bf6c4d",
-      "len": 2078,
+      "hash": "31ebb8e13c4e688c917c678508483a0df37bd8be342653bbb559afadd85d3a0a",
+      "len": 2077,
       "opening": false
     },
     "https://miutmadeira.com/regulations/": {
-      "hash": "3fcb7ceb830b1f8021dfc1d3e4148796b3879082e6875cefe228dfa0cf170d56",
-      "len": 65365,
+      "hash": "4aa3b37884ea90a291bd9225f0c1538cc23a96695ab8adc1cb7ed0d60952586a",
+      "len": 65363,
       "opening": false
     }
   }
